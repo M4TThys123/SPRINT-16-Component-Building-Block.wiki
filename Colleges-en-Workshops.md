@@ -1,4 +1,3 @@
-<h1>Colleges en Workshops</h1>
 <h1><strong>Week 1</strong></h1>
 
 
