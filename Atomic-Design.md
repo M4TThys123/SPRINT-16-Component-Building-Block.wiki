@@ -1,9 +1,8 @@
 # Atomic Design
-![Uploading Screenshot_2023-05-21_at_23.52.43.png…]()
-
+![](https://github.com/M4TThys123/SPRINT-16-Component-Building-Block/blob/main/assets/Atomic%20Design.png?raw=true)
 
 ## **Atoms**
-
+![](https://github.com/M4TThys123/SPRINT-16-Component-Building-Block/blob/main/assets/Atoms.png)
 De zijn de basic bouwblokken, voor mijn componet is `li.footer-item` een **Atom**
 
 
@@ -16,8 +15,8 @@ De zijn de basic bouwblokken, voor mijn componet is `li.footer-item` een **Atom*
 }
 ```
 
-Mijn atom kan een mogelijke element bevatten. Dat is een `a.footer-link` tag. 
-
+Mijn atom kan een mogelijke sub atoms bevatten. Dat is een `a.footer-link` tag. 
+![](https://github.com/M4TThys123/SPRINT-16-Component-Building-Block/blob/main/assets/Sub%20Elementen%20Atoms.png)
 
 `Styling`
 
@@ -38,7 +37,7 @@ Mijn atom kan een mogelijke element bevatten. Dat is een `a.footer-link` tag.
 ```
 
 ## M****olecule****
-
+![](https://github.com/M4TThys123/SPRINT-16-Component-Building-Block/blob/main/assets/Molecule.png)
 
 Nu gaan we Atomen bij elkaar voegen om een M****olecule te maken. Groepen van**** Atomen samengevoegd. Deze groepen zijn list items
 
@@ -53,7 +52,7 @@ Nu gaan we Atomen bij elkaar voegen om een M****olecule te maken. Groepen van***
 ```
 
 ## Organisms
-
+![](https://github.com/M4TThys123/SPRINT-16-Component-Building-Block/blob/main/assets/Organisms.png)
 
 
 `Styling`
@@ -70,5 +69,4 @@ Nu gaan we Atomen bij elkaar voegen om een M****olecule te maken. Groepen van***
 ```
 
 ## ****Templates****
-
-![Untitled](Atomic%20Design%20d4e5c96b18784ca4b07cc383f36b987a/Untitled%204.png)
+![](https://github.com/M4TThys123/SPRINT-16-Component-Building-Block/blob/main/assets/Templates.png)
