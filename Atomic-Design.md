@@ -15,8 +15,8 @@ De zijn de basic bouwblokken, voor mijn componet is `li.footer-item` een **Atom*
 }
 ```
 ### Sub atoms
-![](https://github.com/M4TThys123/SPRINT-16-Component-Building-Block/blob/main/assets/Sub%20Elementen%20Atoms.png)
-Mijn atom kan een mogelijke sub atoms bevatten. Dat is een `a.footer-link` tag. <br>
+![](https://github.com/M4TThys123/SPRINT-16-Component-Building-Block/blob/main/assets/Sub%20Elementen%20Atoms.png) <br>
+Mijn atom kan een mogelijke sub atoms bevatten. Dat is een `a.footer-link` tag. 
 
 
 `Styling`
