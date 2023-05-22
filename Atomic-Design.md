@@ -1,12 +1,11 @@
-a# Atomic Design
+# Atomic Design
+![Uploading Screenshot_2023-05-21_at_23.52.43.png…]()
 
-![Screenshot 2023-05-21 at 23.52.43.png](Atomic%20Design%20d4e5c96b18784ca4b07cc383f36b987a/Screenshot_2023-05-21_at_23.52.43.png)
 
-## A**toms**
+## **Atoms**
 
 De zijn de basic bouwblokken, voor mijn componet is `li.footer-item` een **Atom**
 
-![Untitled](Atomic%20Design%20d4e5c96b18784ca4b07cc383f36b987a/Untitled.png)
 
 `Styling`
 
@@ -19,7 +18,6 @@ De zijn de basic bouwblokken, voor mijn componet is `li.footer-item` een **Atom*
 
 Mijn atom kan een mogelijke element bevatten. Dat is een `a.footer-link` tag. 
 
-![Untitled](Atomic%20Design%20d4e5c96b18784ca4b07cc383f36b987a/Untitled%201.png)
 
 `Styling`
 
@@ -41,7 +39,6 @@ Mijn atom kan een mogelijke element bevatten. Dat is een `a.footer-link` tag.
 
 ## M****olecule****
 
-![Untitled](Atomic%20Design%20d4e5c96b18784ca4b07cc383f36b987a/Untitled%202.png)
 
 Nu gaan we Atomen bij elkaar voegen om een M****olecule te maken. Groepen van**** Atomen samengevoegd. Deze groepen zijn list items
 
@@ -57,7 +54,7 @@ Nu gaan we Atomen bij elkaar voegen om een M****olecule te maken. Groepen van***
 
 ## Organisms
 
-![Untitled](Atomic%20Design%20d4e5c96b18784ca4b07cc383f36b987a/Untitled%203.png)
+
 
 `Styling`
 
