@@ -2,7 +2,7 @@
 ![](https://github.com/M4TThys123/SPRINT-16-Component-Building-Block/blob/main/assets/Atomic%20Design.png?raw=true)
 
 ## **Atoms**
-![](https://github.com/M4TThys123/SPRINT-16-Component-Building-Block/blob/main/assets/Atoms.png)
+![](https://github.com/M4TThys123/SPRINT-16-Component-Building-Block/blob/main/assets/Atoms.png) <br>
 De zijn de basic bouwblokken, voor mijn componet is `li.footer-item` een **Atom**
 
 
