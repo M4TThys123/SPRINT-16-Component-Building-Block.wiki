@@ -108,6 +108,7 @@ Nu gaan we Atomen bij elkaar voegen om een M****olecule te maken. Groepen van***
         flex-direction: row;
         gap: 1rem;
         margin: 0 2.5em;
+
 }
 ```
 
